@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidad | Güiee</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5f8fb;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:#009FE3;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:42px;
+}
+
+header p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    margin-top:-30px;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,.1);
+}
+
+h2{
+    color:#009FE3;
+    margin-top:35px;
+}
+
+.footer{
+    text-align:center;
+    margin:50px;
+    color:#777;
+}
+
+a{
+color:#009FE3;
+text-decoration:none;
+}
+
+ul{
+padding-left:20px;
+}
+
+.notice{
+background:#eef8ff;
+padding:20px;
+border-left:5px solid #009FE3;
+border-radius:8px;
+margin-bottom:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>GÜIEE</h1>
+
+<p>El agua de la piedra</p>
+
+<h2 style="color:white;">Política de Privacidad</h2>
+
+</header>
+
+<div class="container">
+
+<div class="notice">
+
+<strong>Última actualización:</strong> 30 de junio de 2026.
+
+</div>
+
+<p>
+En <strong>Güiee – El agua de la piedra</strong> nos comprometemos a proteger la privacidad de nuestros usuarios y a tratar su información personal de manera responsable, segura y transparente.
+</p>
+
+<h2>Información que recopilamos</h2>
+
+<p>Para brindar correctamente nuestros servicios podemos recopilar la siguiente información:</p>
+
+<ul>
+
+<li>Nombre completo.</li>
+
+<li>Número telefónico.</li>
+
+<li>Dirección de entrega.</li>
+
+<li>Ubicación aproximada para facilitar el servicio (cuando el usuario la autorice).</li>
+
+<li>Fotografía del domicilio, únicamente si el usuario decide agregarla.</li>
+
+<li>Historial de pedidos.</li>
+
+<li>Métodos de pago registrados.</li>
+
+<li>Información técnica del dispositivo.</li>
+
+<li>Token para el envío de notificaciones push.</li>
+
+</ul>
+
+<h2>Uso de la información</h2>
+
+<p>La información recopilada se utiliza únicamente para:</p>
+
+<ul>
+
+<li>Procesar pedidos.</li>
+
+<li>Realizar entregas.</li>
+
+<li>Mostrar el historial de compras.</li>
+
+<li>Enviar confirmaciones y avisos sobre pedidos.</li>
+
+<li>Notificar promociones y novedades (cuando el usuario lo permita).</li>
+
+<li>Brindar soporte.</li>
+
+<li>Mejorar continuamente la aplicación.</li>
+
+</ul>
+
+<h2>Notificaciones Push</h2>
+
+<p>
+
+La aplicación puede enviar notificaciones relacionadas con:
+
+</p>
+
+<ul>
+
+<li>Confirmación de pedidos.</li>
+
+<li>Estado de entrega.</li>
+
+<li>Promociones.</li>
+
+<li>Información importante sobre el servicio.</li>
+
+</ul>
+
+<p>
+
+El usuario puede desactivar las notificaciones desde la configuración de su dispositivo en cualquier momento.
+
+</p>
+
+<h2>Compartición de información</h2>
+
+<p>
+
+No vendemos, alquilamos ni comercializamos la información personal de nuestros usuarios.
+
+</p>
+
+<p>
+
+La información únicamente podrá compartirse cuando sea necesario para:
+
+</p>
+
+<ul>
+
+<li>Prestar el servicio solicitado.</li>
+
+<li>Cumplir obligaciones legales.</li>
+
+<li>Proteger la seguridad de nuestros usuarios o de la empresa.</li>
+
+</ul>
+
+<h2>Seguridad</h2>
+
+<p>
+
+Implementamos medidas técnicas y administrativas razonables para proteger la información almacenada contra pérdida, acceso no autorizado o uso indebido.
+
+</p>
+
+<h2>Derechos del usuario</h2>
+
+<p>
+
+El usuario podrá solicitar en cualquier momento:
+
+</p>
+
+<ul>
+
+<li>Acceso a sus datos personales.</li>
+
+<li>Corrección de información.</li>
+
+<li>Actualización de sus datos.</li>
+
+<li>Eliminación de su cuenta.</li>
+
+</ul>
+
+<h2>Conservación de la información</h2>
+
+<p>
+
+Los datos se conservarán únicamente durante el tiempo necesario para prestar nuestros servicios o cumplir obligaciones legales.
+
+</p>
+
+<h2>Cambios en esta política</h2>
+
+<p>
+
+Esta Política de Privacidad puede actualizarse cuando sea necesario. Cualquier cambio importante será publicado en esta misma página.
+
+</p>
+
+<h2>Contacto</h2>
+
+<p>
+
+Si tienes dudas acerca de esta Política de Privacidad puedes comunicarte con nosotros:
+
+</p>
+
+<p>
+
+<strong>Güiee – El agua de la piedra</strong><br><br>
+
+📱 WhatsApp: <strong>229 667 4315</strong><br>
+
+📧 Correo: <strong>contacto@guiee.com</strong>
+
+</p>
+
+</div>
+
+<div class="footer">
+
+© 2026 Güiee – El agua de la piedra. Todos los derechos reservados.
+
+</div>
+
+</body>
+
+</html>
